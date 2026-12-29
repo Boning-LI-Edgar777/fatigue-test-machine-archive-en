@@ -1,0 +1,2 @@
+# Preserve the SHA-256 of the original recorder exports on every checkout.
+examples/*.csv -text whitespace=cr-at-eol

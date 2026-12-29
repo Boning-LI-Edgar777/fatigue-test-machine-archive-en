@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "Please cite the commit SHA. For experimental data, include the source ID and SHA-256 of the sampling file."
+title: "Horizontal Uniaxial Tensile Fatigue Tester"
+type: dataset
+authors:
+  - name: "Boning-LI-Edgar777"
+url: "https://github.com/Boning-LI-Edgar777/fatigue-test-machine-archive-en"
+abstract: "Mechanical design and assembly records for a horizontal uniaxial tensile fatigue tester for silicone and composite specimens, with purchasing records, control interfaces, a test inventory, and sample and cycle exports."
+keywords:
+  - uniaxial tension
+  - fatigue testing
+  - force acquisition
+  - Arduino Uno
