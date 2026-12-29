@@ -1,4 +1,6 @@
-# Design history
+# Design and build history
+
+I carried out the design, CAD modeling, procurement, assembly and operation of the tester independently. I started with the specimen and load path, selected the drive and frame hardware, then iterated the grips and upright in Fusion before integrating the controls on the bench. The CAD snapshots record the design choices. The procurement record and bench photograph document the transition to a physical machine. [Procurement record](procurement.md) · [Assembly and bench build](assembly.md)
 
 The moving grip follows the screw stage. The fixed grip transfers load through the force transducer into the upright. Alignment of the jaws and transducer defines the load path. The controller uses end-switch signals to schedule motion and records force separately. See [interfaces](docs/interfaces.md) for the distinction between counted and observed travel.
 
@@ -42,7 +44,9 @@ In Tester4, the motor and stage sit on the left, with the lower moving grip on t
 
 The first four gripping meshes date to September 23–24. A second set and revised brace followed on September 28. The brace and fixed lower changed on October 14–17, and a third set followed on October 30. The adjustable lower, cover, support and connectors appeared November 14–15. A pure silicone mold marked width 15 and gauge 30 followed November 30. [Prints](prints.md) lists 25 original paths and 33 supplements, 22 matching existing files.
 
-## 5. Wired integration
+## 5. Bringing the assembled machine into operation
+
+Wired integration connected the motion and force chains on the same bench. The stage drove the moving grip while the fixed grip passed the tensile reaction through the sensor to the upright. The Uno read the two end switches and the transmitter signal. The console gave the operator a way to command the run and retain force and count records. [Bench and console photographs](evidence.md#images)
 
 | Date | Versions and observations |
 |---|---|

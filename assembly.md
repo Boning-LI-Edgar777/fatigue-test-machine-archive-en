@@ -1,10 +1,12 @@
-# Assembly and materials
+# Building and assembling the tester
+
+The build combines standard drive, extrusion and sensing parts with custom grip and support designs. The September assembly model establishes the component layout, and the November bench photograph shows a printed jaw gripping a specimen on the physical rig. The sequence below follows the interfaces I worked through, from the frame and carriage to the grips, force path and controls. [CAD snapshots](cad.md) · [Bench photograph](assets/grip-photo.jpeg)
 
 The stage and upright share a 600 mm 2080 base. The moving lower jaw attaches to the carriage. The fixed grip connects to the upright through the load cell. Align both jaws with the sensing axis. Bolt lengths, hole spacing, tightening torques and switch positions remain incomplete. This reconstruction awaits sign-off against the machine.
 
 ## 1. Matching parts
 
-### Purchased components
+### Standard components and their mounting points
 
 | Quote | Position and function | Source |
 |---|---|---|

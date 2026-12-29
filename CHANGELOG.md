@@ -2,6 +2,10 @@
 
 These revisions refer to documentation and inventories. See [design history](design.md) for hardware and control changes.
 
+## Design and build narrative
+
+The README now follows the author's work from layout and CAD revisions through sourcing, assembly, controls integration and operation. The design, assembly and procurement notes explain how the parts and revisions fit into that build. Detailed measurements and verification procedures remain in their reference documents.
+
 ## English edition
 
 Translated the records and path labels from revision `14870cc3b033d089cdc6294d5cb55c21d13e4a96`. The source identifiers, inventory order, original hashes, five images and two recorder exports are preserved.

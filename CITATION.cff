@@ -5,7 +5,7 @@ type: dataset
 authors:
   - name: "Boning-LI-Edgar777"
 url: "https://github.com/Boning-LI-Edgar777/fatigue-test-machine-archive-en"
-abstract: "Mechanical design and assembly records for a horizontal uniaxial tensile fatigue tester for silicone and composite specimens, with purchasing records, control interfaces, a test inventory, and sample and cycle exports."
+abstract: "Records of an independently designed and built horizontal uniaxial tensile fatigue tester, from Fusion CAD and component sourcing through frame and grip assembly, controls integration and bench operation. Includes source inventories and selected run records."
 keywords:
   - uniaxial tension
   - fatigue testing

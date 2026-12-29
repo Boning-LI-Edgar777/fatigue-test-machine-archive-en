@@ -1,4 +1,6 @@
-# Procurement and component records
+# Sourcing parts for the build
+
+I sourced the drive, electrical and frame components around the layout I modeled. The purchasing list records which sizes and options I chose. The grip halves, brace and molds have separate design records, so they can be traced alongside the standard parts at each assembly interface. [Design history](design.md) · [Print inventory](prints.md)
 
 Edgar compiled `Procurement-list(3).pdf` (S01) on October 8, 2026 at 18:29:42. Pages 1–4 combine product pages, selected options, customer-service messages and project CAD images. Page 5 summarizes quotes. Page 6 has only a page number. The timestamp dates the document. There is no order number, payment, freight invoice or receiving inspection.
 
